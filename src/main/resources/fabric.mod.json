@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"face_heads","version":"1.0.0","name":"Face Heads","environment":"client",
+ "mixins":["face_heads.mixins.json"],"depends":{"fabricloader":">=0.19.5","minecraft":"1.21.11"}}
